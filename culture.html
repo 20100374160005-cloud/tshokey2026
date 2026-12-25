@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Culture & Heritage | Y-THRIVE Bhutan</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =====================================
+           COLOUR PALETTE
+        ===================================== */
+
+        :root {
+            --cream: #F7F4EA;
+            --soft-sage: #E8EBDD;
+            --wild-sage: #C7D0B6;
+            --moss: #788767;
+            --olive: #46563B;
+            --deep-olive: #303F2D;
+            --gold: #C4A46A;
+            --text: #424A3B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--text);
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+
+        /* =====================================
+           NAVIGATION
+        ===================================== */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 17px 7%;
+            background: linear-gradient(110deg, #303F2D, #46563B);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 18px rgba(35, 49, 32, 0.2);
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .logo {
+            font-family: 'Great Vibes', cursive;
+            font-size: 35px;
+            color: var(--cream);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--cream);
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #DCC99D;
+        }
+
+
+        /* =====================================
+           HERO SECTION
+        ===================================== */
+
+        .hero {
+            min-height: 620px;
+            background:
+                linear-gradient(
+                    rgba(35, 49, 32, 0.58),
+                    rgba(35, 49, 32, 0.65)
+                ),
+                url('https://services.bhutan.travel/storage/tour_operators_photo/70-Thimphu-Dzong-O8GBdB.jpg');
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+            padding: 80px 20px;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            line-height: 1.2;
+            margin-bottom: 22px;
+            color: #FFF9EC;
+        }
+
+        .hero h1 span {
+            font-family: 'Great Vibes', cursive;
+            font-size: 1.15em;
+            color: #DCC99D;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            font-size: 17px;
+            color: #F2F0E6;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 32px;
+            padding: 14px 32px;
+            background: var(--cream);
+            color: var(--deep-olive);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .hero-button:hover {
+            background: var(--gold);
+            color: var(--deep-olive);
+            transform: translateY(-3px);
+        }
+
+
+        /* =====================================
+           GENERAL SECTIONS
+        ===================================== */
+
+        section {
+            padding: 90px 8%;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 780px;
+            margin: 0 auto 50px;
+        }
+
+        .section-heading small {
+            color: var(--moss);
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 11px;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(30px, 5vw, 44px);
+            color: var(--deep-olive);
+            margin: 12px 0;
+        }
+
+        .section-heading p {
+            color: #697363;
+            line-height: 1.9;
+        }
+
+
+        /* =====================================
+           INTRODUCTION
+        ===================================== */
+
+        .intro-section {
+            background: linear-gradient(
+                180deg,
+                #F7F4EA,
+                #EDF0E5
+            );
+        }
+
+        .intro {
+            max-width: 950px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .intro p {
+            font-size: 16px;
+            color: #626D5C;
+            line-height: 2;
+        }
+
+        .intro strong {
+            color: var(--olive);
+        }
+
+
+        /* =====================================
+           IMAGE CARDS
+        ===================================== */
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 55px;
+        }
+
+        .image-card {
+            background: #E8EBDD;
+            border-radius: 17px;
+            overflow: hidden;
+            box-shadow: 0 10px 28px rgba(48, 63, 45, 0.11);
+            border: 1px solid #C7D0B6;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .image-card:nth-child(2) {
+            background: #E9E3D2;
+        }
+
+        .image-card:nth-child(3) {
+            background: #DCE5D6;
+        }
+
+        .image-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 32px rgba(48, 63, 45, 0.17);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 245px;
+            object-fit: cover;
+            display: block;
+            transition: 0.4s;
+        }
+
+        .image-card:hover img {
+            transform: scale(1.04);
+        }
+
+        .image-card-content {
+            padding: 26px;
+        }
+
+        .image-card h3 {
+            font-size: 23px;
+            color: var(--deep-olive);
+            margin-bottom: 10px;
+        }
+
+        .image-card p {
+            font-size: 14px;
+            color: #687263;
+            line-height: 1.8;
+        }
+
+
+        /* =====================================
+           CULTURAL KNOWLEDGE
+        ===================================== */
+
+        .knowledge {
+            background: linear-gradient(
+                135deg,
+                #DCE5D6,
+                #C7D0B6
+            );
+        }
+
+        .knowledge-container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .knowledge-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            align-items: stretch;
+            margin-bottom: 38px;
+            background: #F1F0E4;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 9px 28px rgba(48, 63, 45, 0.1);
+            border: 1px solid #C7D0B6;
+            transition: transform 0.3s ease;
+        }
+
+        .knowledge-card:nth-child(2) {
+            background: #E1E8D9;
+        }
+
+        .knowledge-card:nth-child(3) {
+            background: #E9E3D2;
+        }
+
+        .knowledge-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .knowledge-card:nth-child(even) {
+            direction: rtl;
+        }
+
+        .knowledge-card:nth-child(even) .knowledge-text {
+            direction: ltr;
+        }
+
+        .knowledge-card img {
+            width: 100%;
+            height: 100%;
+            min-height: 370px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .knowledge-text {
+            padding: 38px;
+        }
+
+        .knowledge-text small {
+            color: var(--moss);
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 11px;
+        }
+
+        .knowledge-text h3 {
+            font-size: 29px;
+            color: var(--deep-olive);
+            margin: 12px 0 17px;
+        }
+
+        .knowledge-text p {
+            color: #5F6C59;
+            margin-bottom: 14px;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .knowledge-text strong {
+            color: var(--olive);
+        }
+
+
+        /* =====================================
+           CULTURAL VALUES
+        ===================================== */
+
+        .values {
+            background: linear-gradient(
+                180deg,
+                #F1F0E4,
+                #E8EBDD
+            );
+        }
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .value-card {
+            padding: 35px 27px;
+            background: #E8EBDD;
+            border-radius: 16px;
+            border: 1px solid #CBD4BE;
+            border-bottom: 4px solid var(--gold);
+            text-align: center;
+            box-shadow: 0 7px 22px rgba(48, 63, 45, 0.07);
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        .value-card:nth-child(3n+2) {
+            background: #E9E3D2;
+        }
+
+        .value-card:nth-child(3n) {
+            background: #DCE5D6;
+        }
+
+        .value-card:hover {
+            transform: translateY(-6px);
+            background: #C7D0B6;
+        }
+
+        .value-card h3 {
+            color: var(--deep-olive);
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .value-card p {
+            color: #697363;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+
+        /* =====================================
+           ZORIG CHUSUM
+        ===================================== */
+
+        .arts {
+            background: linear-gradient(
+                135deg,
+                #C7D0B6,
+                #E1E8D9
+            );
+        }
+
+        .arts-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .arts-card {
+            background: #E8EBDD;
+            border-radius: 17px;
+            overflow: hidden;
+            box-shadow: 0 9px 26px rgba(48, 63, 45, 0.1);
+            border: 1px solid #C7D0B6;
+            transition: transform 0.3s ease;
+        }
+
+        .arts-card:nth-child(2),
+        .arts-card:nth-child(3) {
+            background: #E9E3D2;
+        }
+
+        .arts-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .arts-card img {
+            width: 100%;
+            height: 290px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .arts-content {
+            padding: 28px;
+        }
+
+        .arts-content h3 {
+            color: var(--deep-olive);
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .arts-content p {
+            font-size: 14px;
+            color: #65705F;
+            line-height: 1.9;
+        }
+
+
+        /* =====================================
+           YOUTH PARTICIPATION
+        ===================================== */
+
+        .youth-section {
+            background: linear-gradient(
+                180deg,
+                #E8EBDD,
+                #F7F4EA
+            );
+        }
+
+
+        /* =====================================
+           QUIZ
+        ===================================== */
+
+        .quiz {
+            background: linear-gradient(
+                135deg,
+                #303F2D,
+                #46563B
+            );
+            color: white;
+            position: relative;
+        }
+
+        .quiz .section-heading h2 {
+            color: #FFF9EC;
+        }
+
+        .quiz .section-heading p {
+            color: #D2D9C8;
+        }
+
+        .quiz .section-heading small {
+            color: #D5BD88;
+        }
+
+        .quiz-container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .question {
+            background: #E8EBDD;
+            color: var(--text);
+            padding: 28px;
+            margin-bottom: 22px;
+            border-radius: 15px;
+            border-left: 5px solid var(--gold);
+            box-shadow: 0 7px 20px rgba(0, 0, 0, 0.13);
+            transition: transform 0.3s ease;
+        }
+
+        .question:nth-child(even) {
+            background: #E9E3D2;
+        }
+
+        .question:hover {
+            transform: translateY(-3px);
+        }
+
+        .question h3 {
+            font-size: 19px;
+            margin-bottom: 17px;
+            color: var(--deep-olive);
+        }
+
+        .options {
+            padding-left: 23px;
+            color: #586451;
+        }
+
+        .options li {
+            margin: 9px 0;
+            font-size: 14px;
+        }
+
+        .options li::marker {
+            color: var(--moss);
+            font-weight: bold;
+        }
+
+        details {
+            margin-top: 20px;
+            border-top: 1px solid #DCE2D5;
+            padding-top: 14px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 700;
+            color: var(--olive);
+            font-size: 14px;
+        }
+
+        summary:hover {
+            color: var(--moss);
+        }
+
+        .answer {
+            padding: 14px 0 0;
+            color: #56644F;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+
+        /* =====================================
+           CLOSING
+        ===================================== */
+
+        .closing {
+            text-align: center;
+            background: linear-gradient(
+                135deg,
+                #C7D0B6,
+                #A9B99A
+            );
+            padding: 100px 20px;
+        }
+
+        .closing h2 {
+            font-size: clamp(30px, 5vw, 44px);
+            color: var(--deep-olive);
+            margin-bottom: 20px;
+        }
+
+        .closing p {
+            max-width: 720px;
+            margin: auto;
+            color: #4F5D47;
+            line-height: 1.9;
+        }
+
+        .closing-quote {
+            margin-top: 30px;
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            font-style: italic;
+            color: var(--deep-olive);
+        }
+
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        footer {
+            background: #263526;
+            color: #E8EBDD;
+            text-align: center;
+            padding: 42px 20px;
+            border-top: 3px solid var(--gold);
+        }
+
+        footer h2 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 39px;
+            color: #DCC99D;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            font-size: 13px;
+            color: #C6D0BD;
+            line-height: 1.9;
+        }
+
+
+        /* =====================================
+           RESPONSIVE DESIGN
+        ===================================== */
+
+        @media (max-width: 850px) {
+
+            .image-grid,
+            .value-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .knowledge-card {
+                grid-template-columns: 1fr;
+            }
+
+            .knowledge-card:nth-child(even) {
+                direction: ltr;
+            }
+
+            .knowledge-card img {
+                height: 300px;
+                min-height: 0;
+            }
+
+            .knowledge-text {
+                padding: 30px;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                gap: 12px;
+                padding: 15px 5%;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 13px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .hero {
+                min-height: 490px;
+            }
+
+            section {
+                padding: 65px 6%;
+            }
+
+            .image-grid,
+            .value-grid,
+            .arts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .knowledge-text {
+                padding: 24px;
+            }
+
+            .knowledge-text h3 {
+                font-size: 25px;
+            }
+
+            .question {
+                padding: 22px;
+            }
+
+            .arts-card img {
+                height: 250px;
+            }
+
+            .closing {
+                padding: 75px 22px;
+            }
+
+            .closing-quote {
+                font-size: 19px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="index.html" class="logo">
+            Y-THRIVE Bhutan
+        </a>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#pillars">Four Pillars</a></li>
+            <li><a href="#heritage">Heritage</a></li>
+            <li><a href="#quiz">Culture Quiz</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Preserving Our Roots,<br>
+                <span>Inspiring Our Future</span>
+            </h1>
+
+            <p>
+                Discover the traditions, values, history and artistic
+                heritage that make Bhutan unique. Our culture is not
+                simply something we inherit; it is something we must
+                protect, practise and pass on.
+            </p>
+
+            <a href="#heritage" class="hero-button">
+                Explore Our Heritage
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro-section">
+
+        <div class="section-heading">
+
+            <small>Our Identity</small>
+
+            <h2>A Living Heritage</h2>
+
+        </div>
+
+        <div class="intro">
+
+            <p>
+                Bhutan's cultural identity is deeply connected to its
+                history, spiritual traditions, language, architecture,
+                festivals and way of life. These traditions reflect the
+                values of respect, harmony, compassion and community.
+                Through the fourth pillar of Gross National Happiness,
+                <strong>preservation and promotion of culture</strong>,
+                Bhutan recognises that development should not come at
+                the cost of its cultural identity.
+            </p>
+
+        </div>
+
+
+        <div class="image-grid">
+
+            <div class="image-card">
+
+                <img
+                    src="https://services.bhutan.travel/storage/tour_operators_photo/70-Thimphu-Dzong-O8GBdB.jpg"
+                    alt="Traditional Bhutanese architecture and dzong"
+                    loading="lazy">
+
+                <div class="image-card-content">
+
+                    <h3>Architecture</h3>
+
+                    <p>
+                        Bhutanese dzongs and traditional buildings
+                        reflect our craftsmanship, history and
+                        architectural identity.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="image-card">
+
+                <img
+                    src="https://www.kuonitumlare.com/documents/2398179/0/Bhutan_banner.jpg/8bb62f0e-21de-ec8a-8c76-927f811002b8"
+                    alt="Bhutanese traditional festival"
+                    loading="lazy">
+
+                <div class="image-card-content">
+
+                    <h3>Festivals</h3>
+
+                    <p>
+                        Tshechus bring communities together through
+                        sacred mask dances, music and religious
+                        traditions.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="image-card">
+
+                <img
+                    src="https://images.benchmarkemail.com/client1102729/image11044487.jpg"
+                    alt="Traditional Bhutanese weaving"
+                    loading="lazy">
+
+                <div class="image-card-content">
+
+                    <h3>Traditional Textiles</h3>
+
+                    <p>
+                        Bhutanese weaving preserves intricate patterns,
+                        techniques and knowledge passed down through
+                        generations.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CULTURAL HERITAGE -->
+
+    <section class="knowledge" id="heritage">
+
+        <div class="section-heading">
+
+            <small>Traditions and Customs</small>
+
+            <h2>Understanding Our Cultural Heritage</h2>
+
+            <p>
+                Discover the customs and practices that continue to
+                shape Bhutanese society.
+            </p>
+
+        </div>
+
+
+        <div class="knowledge-container">
+
+
+            <div class="knowledge-card">
+
+                <img
+                    src="https://www.kuonitumlare.com/documents/2398179/0/Bhutan_banner.jpg/8bb62f0e-21de-ec8a-8c76-927f811002b8"
+                    alt="Bhutanese people wearing traditional clothing"
+                    loading="lazy">
+
+                <div class="knowledge-text">
+
+                    <small>Traditional Etiquette</small>
+
+                    <h3>Za Cha Dro Sum</h3>
+
+                    <p>
+                        Za Cha Dro Sum refers to three aspects of
+                        traditional Bhutanese etiquette and proper
+                        conduct. It is associated with the way people
+                        eat, behave and move in social settings.
+                    </p>
+
+                    <p>
+                        These customs encourage discipline, respect,
+                        humility and consideration for others.
+                        They remind us that culture is reflected not
+                        only in ceremonies but also in everyday actions.
+                    </p>
+
+                    <p>
+                        <strong>Why it matters:</strong> Practising
+                        respectful conduct helps preserve traditional
+                        values and strengthens harmony within society.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="knowledge-card">
+
+                <img
+                    src="https://assets.telegraphindia.com/telegraph/2024/Sep/1725895807_traditional-bhutanese-cuisine-served-in-historic-restaurant-1.jpg"
+                    alt="Traditional Bhutanese food"
+                    loading="lazy">
+
+                <div class="knowledge-text">
+
+                    <small>Traditional Ceremony</small>
+
+                    <h3>Zhugdrey Phuensum Tshogpa</h3>
+
+                    <p>
+                        Zhugdrey Phuensum Tshogpa is a traditional
+                        Bhutanese ceremonial food offering and
+                        arrangement associated with formal occasions.
+                        It reflects the importance of hospitality,
+                        auspiciousness and respect.
+                    </p>
+
+                    <p>
+                        Traditional food offerings and arrangements
+                        are meaningful parts of Bhutanese ceremonies.
+                        They express goodwill and the wish for
+                        well-being and prosperity.
+                    </p>
+
+                    <p>
+                        <strong>Why it matters:</strong> Understanding
+                        traditional ceremonial practices helps young
+                        people appreciate the meaning behind customs
+                        that might otherwise be overlooked.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="knowledge-card">
+
+                <img
+                    src="https://www.samtsehss.edu.bt/assets/images/articlePhoto/1980.JPG"
+                    alt="Students from Samtse Higher Secondary School wearing traditional Bhutanese gho and kira"
+                    loading="lazy">
+
+                <div class="knowledge-text">
+
+                    <small>National Identity</small>
+
+                    <h3>Gho and Kira</h3>
+
+                    <p>
+                        The gho and kira are Bhutan's traditional
+                        national dress. The gho is traditionally worn
+                        by men, while the kira is traditionally worn
+                        by women.
+                    </p>
+
+                    <p>
+                        Their designs, fabrics and patterns reflect
+                        Bhutan's textile heritage. Different regional
+                        weaving traditions contribute to the variety
+                        of colours and patterns found in Bhutanese
+                        clothing.
+                    </p>
+
+                    <p>
+                        <strong>Why it matters:</strong> Wearing and
+                        understanding traditional dress helps preserve
+                        a visible expression of Bhutanese identity.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CULTURAL VALUES -->
+
+    <section class="values">
+
+        <div class="section-heading">
+
+            <small>Values We Carry</small>
+
+            <h2>The Heart of Bhutanese Culture</h2>
+
+            <p>
+                Our traditions are strengthened by the values
+                we practise every day.
+            </p>
+
+        </div>
+
+
+        <div class="value-grid">
+
+            <div class="value-card">
+
+                <h3>Respect</h3>
+
+                <p>
+                    Showing respect to elders, teachers, communities
+                    and the traditions that shape our identity.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Compassion</h3>
+
+                <p>
+                    Treating people and all living beings with kindness,
+                    understanding and consideration.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Community</h3>
+
+                <p>
+                    Preserving the spirit of cooperation, unity
+                    and shared responsibility.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Humility</h3>
+
+                <p>
+                    Practising modesty, gratitude and appreciation
+                    for others.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Responsibility</h3>
+
+                <p>
+                    Taking responsibility for protecting our heritage
+                    and passing it to future generations.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Harmony</h3>
+
+                <p>
+                    Maintaining balance between people, nature,
+                    spirituality and society.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ZORIG CHUSUM -->
+
+    <section class="arts">
+
+        <div class="section-heading">
+
+            <small>Our Artistic Legacy</small>
+
+            <h2>Zorig Chusum: The Thirteen Traditional Arts</h2>
+
+            <p>
+                Zorig Chusum represents Bhutan's thirteen traditional
+                arts and crafts. These skills preserve the creativity,
+                knowledge and craftsmanship of Bhutanese artisans.
+            </p>
+
+        </div>
+
+
+        <div class="arts-grid">
+
+
+            <div class="arts-card">
+
+                <img
+                    src="https://3.bp.blogspot.com/-ZubywQplLJk/WYlWtefottI/AAAAAAAABpE/qaBt9hijQXoFWspJsaCAy5xbgLV7kFUygCKgBGAs/s1600/parzo.jpg"
+                    alt="Bhutanese artisan practising traditional wood carving"
+                    loading="lazy">
+
+                <div class="arts-content">
+
+                    <h3>Parzo – Woodcarving</h3>
+
+                    <p>
+                        Woodcarving is an important Bhutanese craft
+                        used in traditional architecture, decorative
+                        designs, furniture and religious objects.
+                        Skilled artisans carefully create detailed
+                        patterns that reflect Bhutanese artistic
+                        traditions.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="arts-card">
+
+                <img
+                    src="https://images.benchmarkemail.com/client1102729/image11044487.jpg"
+                    alt="Traditional Bhutanese textile weaving"
+                    loading="lazy">
+
+                <div class="arts-content">
+
+                    <h3>Thagzo – Weaving</h3>
+
+                    <p>
+                        Weaving is one of Bhutan's important traditional
+                        crafts. Artisans use specialised techniques
+                        to create textiles with intricate patterns
+                        and colours, especially for traditional
+                        Bhutanese clothing.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="arts-card">
+
+                <img
+                    src="https://miro.medium.com/v2/0%2AgFceCPPhULYfNf2-.jpg"
+                    alt="Traditional Buddhist thangka painting"
+                    loading="lazy">
+
+                <div class="arts-content">
+
+                    <h3>Lhazo – Painting</h3>
+
+                    <p>
+                        Traditional Bhutanese painting includes
+                        religious and decorative artwork. Artists
+                        follow established techniques and proportions
+                        to create paintings that carry cultural
+                        and spiritual significance.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="arts-card">
+
+                <img
+                    src="https://services.bhutan.travel/storage/tour_operators_photo/70-Thimphu-Dzong-O8GBdB.jpg"
+                    alt="Traditional Bhutanese dzong architecture"
+                    loading="lazy">
+
+                <div class="arts-content">
+
+                    <h3>Dozo – Stonework</h3>
+
+                    <p>
+                        Stonework contributes to Bhutan's traditional
+                        architecture. The careful construction of
+                        walls, buildings and structures demonstrates
+                        the practical knowledge and craftsmanship
+                        of Bhutanese builders.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- YOUTH PARTICIPATION -->
+
+    <section class="youth-section">
+
+        <div class="section-heading">
+
+            <small>The Next Generation</small>
+
+            <h2>How Can Youth Preserve Our Culture?</h2>
+
+            <p>
+                Cultural preservation is not only the responsibility
+                of institutions. Young people have an important role
+                in keeping traditions alive.
+            </p>
+
+        </div>
+
+
+        <div class="value-grid">
+
+
+            <div class="value-card">
+
+                <h3>Learn from Elders</h3>
+
+                <p>
+                    Record traditional stories, customs, songs
+                    and local knowledge from older generations.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Support Local Artisans</h3>
+
+                <p>
+                    Appreciate traditional crafts and promote
+                    the work of Bhutanese artists and weavers.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Celebrate Festivals</h3>
+
+                <p>
+                    Participate respectfully in cultural events
+                    and understand their historical significance.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Promote Our Language</h3>
+
+                <p>
+                    Value Dzongkha and local languages by using
+                    and sharing them in everyday life.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Share Knowledge</h3>
+
+                <p>
+                    Use digital platforms to share accurate
+                    information about Bhutanese culture.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <h3>Practise Traditions</h3>
+
+                <p>
+                    Respect traditional etiquette and incorporate
+                    positive cultural values into daily life.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CULTURE QUIZ -->
+
+    <section class="quiz" id="quiz">
+
+        <div class="section-heading">
+
+            <small>Test Your Knowledge</small>
+
+            <h2>How Well Do You Know Bhutan?</h2>
+
+            <p>
+                Challenge yourself with these questions about
+                Bhutanese traditions, history and cultural heritage.
+                Reveal each answer after attempting the question.
+            </p>
+
+        </div>
+
+
+        <div class="quiz-container">
+
+
+            <div class="question">
+
+                <h3>1. What does Zorig Chusum refer to?</h3>
+
+                <ol class="options" type="A">
+                    <li>The four pillars of GNH</li>
+                    <li>The thirteen traditional arts and crafts</li>
+                    <li>The eight auspicious symbols</li>
+                    <li>The traditional festivals of Bhutan</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: B – The thirteen traditional
+                        arts and crafts.
+                    </p>
+                </details>
+
+            </div>
+
+
+            <div class="question">
+
+                <h3>2. Which traditional art is associated with weaving?</h3>
+
+                <ol class="options" type="A">
+                    <li>Thagzo</li>
+                    <li>Parzo</li>
+                    <li>Lhazo</li>
+                    <li>Dozo</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: A – Thagzo.
+                    </p>
+                </details>
+
+            </div>
+
+
+            <div class="question">
+
+                <h3>3. What is the traditional national dress worn by Bhutanese women called?</h3>
+
+                <ol class="options" type="A">
+                    <li>Gho</li>
+                    <li>Kabney</li>
+                    <li>Kira</li>
+                    <li>Rachu</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: C – Kira.
+                    </p>
+                </details>
+
+            </div>
+
+
+            <div class="question">
+
+                <h3>4. Which of the following is associated with Bhutanese traditional woodcarving?</h3>
+
+                <ol class="options" type="A">
+                    <li>Thagzo</li>
+                    <li>Parzo</li>
+                    <li>Shagzo</li>
+                    <li>Garzo</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: B – Parzo.
+                    </p>
+                </details>
+
+            </div>
+
+
+            <div class="question">
+
+                <h3>5. Which festival is especially associated with sacred mask dances and religious performances?</h3>
+
+                <ol class="options" type="A">
+                    <li>Tshechu</li>
+                    <li>Losar</li>
+                    <li>Nyilo</li>
+                    <li>Chunipa Losar</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: A – Tshechu.
+                    </p>
+                </details>
+
+            </div>
+
+
+            <div class="question">
+
+                <h3>6. What is the name of the traditional Bhutanese national dress worn by men?</h3>
+
+                <ol class="options" type="A">
+                    <li>Kira</li>
+                    <li>Gho</li>
+                    <li>Rachu</li>
+                    <li>Kabney</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: B – Gho.
+                    </p>
+                </details>
+
+            </div>
+
+
+            <div class="question">
+
+                <h3>7. Which traditional art is associated with painting?</h3>
+
+                <ol class="options" type="A">
+                    <li>Dozo</li>
+                    <li>Shagzo</li>
+                    <li>Lhazo</li>
+                    <li>Thagzo</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: C – Lhazo.
+                    </p>
+                </details>
+
+            </div>
+
+
+            <div class="question">
+
+                <h3>8. What is one important purpose of preserving Bhutanese traditional customs?</h3>
+
+                <ol class="options" type="A">
+                    <li>To prevent all social change</li>
+                    <li>To preserve cultural identity and values</li>
+                    <li>To replace modern education</li>
+                    <li>To limit cultural exchange</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: B – To preserve cultural
+                        identity and values.
+                    </p>
+                </details>
+
+            </div>
+
+
+            <div class="question">
+
+                <h3>9. Which of the following best describes Za Cha Dro Sum?</h3>
+
+                <ol class="options" type="A">
+                    <li>A traditional weaving pattern</li>
+                    <li>Three aspects of traditional etiquette and conduct</li>
+                    <li>A type of Bhutanese architecture</li>
+                    <li>A religious mask dance</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: B – Three aspects of
+                        traditional etiquette and conduct.
+                    </p>
+                </details>
+
+            </div>
+
+
+            <div class="question">
+
+                <h3>10. Which GNH pillar focuses on protecting and promoting Bhutanese traditions?</h3>
+
+                <ol class="options" type="A">
+                    <li>Good Governance</li>
+                    <li>Sustainable and Equitable Socio-economic Development</li>
+                    <li>Preservation and Promotion of Culture</li>
+                    <li>Environmental Conservation</li>
+                </ol>
+
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p class="answer">
+                        Correct answer: C – Preservation and
+                        Promotion of Culture.
+                    </p>
+                </details>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- CLOSING MESSAGE -->
+
+    <section class="closing">
+
+        <h2>Our Culture. Our Identity. Our Responsibility.</h2>
+
+        <p>
+            As Bhutan moves towards the future, its young generation
+            must carry its cultural heritage forward. Progress should
+            not mean forgetting where we come from. By learning,
+            practising and sharing our traditions, we ensure that
+            Bhutan's identity continues to flourish.
+        </p>
+
+        <p class="closing-quote">
+            "A nation that preserves its roots gives its future
+            the strength to grow."
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Y-THRIVE Bhutan</h2>
+
+        <p>
+            Empowering Youth. Preserving Culture. Promoting GNH.
+        </p>
+
+        <p>
+            © 2026 Y-THRIVE Bhutan. All rights reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+</html>

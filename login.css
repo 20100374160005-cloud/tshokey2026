@@ -1,0 +1,338 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #F7F4EA;
+    --soft-sage: #E8EBDD;
+    --wild-sage: #C7D0B6;
+    --moss: #788767;
+    --olive: #46563B;
+    --deep-olive: #303F2D;
+    --maroon: #713B38;
+    --gold: #C4A46A;
+    --text: #424A3B;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background:
+        radial-gradient(circle at top left, #E8EBDD, transparent 35%),
+        linear-gradient(135deg, #F7F4EA, #E1E7D8);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+
+/* HEADER */
+
+.topbar {
+    background: linear-gradient(110deg, #263D30, #46563B);
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.topbar::after {
+    content: "";
+    position: absolute;
+    height: 6px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: repeating-linear-gradient(
+        90deg,
+        #A94B3F 0 18px,
+        #C4A46A 18px 36px,
+        #46563B 36px 54px,
+        #F7F0DF 54px 72px
+    );
+}
+
+.logo {
+    color: #E8C58B;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-style: italic;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.back-link {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.back-link:hover {
+    color: #E8C58B;
+}
+
+
+/* MAIN LAYOUT */
+
+.account-container {
+    max-width: 1150px;
+    margin: 65px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 65px;
+    align-items: center;
+}
+
+
+/* WELCOME PANEL */
+
+.welcome-panel {
+    padding: 35px 10px;
+}
+
+.eyebrow {
+    color: #A47B3D;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.welcome-panel h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 4vw, 55px);
+    line-height: 1.2;
+    color: var(--deep-olive);
+    margin-bottom: 25px;
+}
+
+.welcome-panel > p:not(.eyebrow) {
+    line-height: 1.9;
+    color: #68736A;
+    font-size: 15px;
+    max-width: 470px;
+}
+
+.welcome-quote {
+    border-left: 4px solid var(--gold);
+    padding: 15px 20px;
+    margin-top: 38px;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-style: italic;
+    color: var(--maroon);
+    line-height: 1.6;
+}
+
+.decorative-line {
+    width: 100px;
+    height: 4px;
+    margin-top: 35px;
+    background: linear-gradient(
+        90deg,
+        var(--maroon),
+        var(--gold),
+        var(--olive)
+    );
+}
+
+.welcome-small {
+    margin-top: 18px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--olive);
+    font-weight: 700;
+}
+
+
+/* ACCOUNT CARD */
+
+.account-card {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(196, 164, 106, 0.5);
+    box-shadow: 0 20px 50px rgba(35, 55, 43, 0.10);
+    position: relative;
+}
+
+.account-card::before {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    border: 1px solid rgba(196, 164, 106, 0.25);
+    border-radius: 14px;
+    pointer-events: none;
+}
+
+.card-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 31px;
+    color: var(--deep-olive);
+    margin-bottom: 9px;
+}
+
+.card-heading > p:last-child {
+    font-size: 13px;
+    color: #818981;
+    margin-bottom: 25px;
+}
+
+
+/* FORM */
+
+.account-form label {
+    display: block;
+    margin: 16px 0 7px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--deep-olive);
+}
+
+.account-form input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D9DFD2;
+    border-radius: 8px;
+    background: #FBFCF8;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.account-form input:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(196, 164, 106, 0.12);
+}
+
+.demo-notice {
+    font-size: 11px;
+    line-height: 1.7;
+    color: #795B36;
+    background: #F3EBDD;
+    border-left: 3px solid var(--gold);
+    padding: 12px;
+    margin-top: 22px;
+}
+
+.submit-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background: linear-gradient(110deg, #304635, #526747);
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background: var(--maroon);
+    transform: translateY(-2px);
+}
+
+
+/* SIGN IN INFORMATION */
+
+.signin-section {
+    border-top: 1px solid #E5E5D9;
+    margin-top: 30px;
+    padding-top: 25px;
+    text-align: center;
+}
+
+.signin-section h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--deep-olive);
+    font-size: 20px;
+}
+
+.signin-section p {
+    color: #818981;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+.signin-link {
+    color: var(--maroon);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.signin-link:hover {
+    color: var(--gold);
+}
+
+
+/* FOOTER */
+
+footer {
+    background: var(--deep-olive);
+    color: var(--cream);
+    text-align: center;
+    padding: 27px 15px;
+    border-top: 6px solid var(--gold);
+    font-size: 12px;
+}
+
+footer span {
+    display: block;
+    color: #D8C69D;
+    margin-top: 7px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .account-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin: 30px auto;
+    }
+
+    .welcome-panel {
+        padding: 15px;
+    }
+
+    .welcome-panel h1 {
+        font-size: 38px;
+    }
+
+    .account-card {
+        padding: 30px 24px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .topbar {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .back-link {
+        font-size: 11px;
+    }
+
+    .welcome-panel h1 {
+        font-size: 33px;
+    }
+}

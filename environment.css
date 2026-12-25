@@ -1,0 +1,525 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #B9C9B9;
+    color: #354638;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* NAVIGATION */
+
+.env-navbar {
+    width: 100%;
+    background: #173d2c;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.env-logo {
+    font-family: 'Great Vibes', cursive;
+    color: #f2dfb0;
+    font-size: 34px;
+}
+
+.env-navigation {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.env-navigation a {
+    color: #f5f1e8;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.env-navigation a:hover,
+.env-navigation a.current {
+    color: #d6b66d;
+}
+
+
+/* HERO SECTION */
+
+.env-hero {
+    min-height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 8%;
+
+    background:
+        linear-gradient(
+            rgba(14, 45, 31, 0.78),
+            rgba(14, 45, 31, 0.78)
+        ),
+        url("https://services.bhutan.travel/storage/tour_operators_photo/662-Takstang-Monastery-in-Paro-Bhutan-iZoPdA.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.env-hero-content {
+    max-width: 850px;
+}
+
+.env-small-heading {
+    color: #b89451;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.8;
+}
+
+.env-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 66px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.env-hero-content > p:not(.env-small-heading) {
+    max-width: 720px;
+    margin: 0 auto 32px;
+    color: #f0eee7;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+
+/* BUTTON */
+
+.env-button {
+    display: inline-block;
+    padding: 14px 27px;
+    background: #c6a45e;
+    color: #173d2c;
+    font-weight: 700;
+    font-size: 13px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.env-button:hover {
+    background: #e6d5ad;
+    transform: translateY(-3px);
+}
+
+
+/* INTRODUCTION */
+
+.env-introduction {
+    max-width: 900px;
+    margin: auto;
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.env-introduction h2,
+.env-section-heading h2,
+.env-importance h2,
+.env-resource h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 44px);
+    color: #214b35;
+    margin: 15px 0 22px;
+}
+
+.env-introduction p:not(.env-small-heading) {
+    color: #687467;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 13px;
+}
+
+
+/* SECTION HEADINGS */
+
+.env-section-heading {
+    max-width: 820px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.env-section-heading > p:last-child {
+    color: #687467;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+
+/* WILDLIFE MAP */
+
+.env-map-section {
+    padding: 85px 7%;
+    background: #AABDAE;
+}
+
+.env-map-frame {
+    max-width: 1150px;
+    margin: auto;
+    background: #fff;
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.09);
+}
+
+.env-wildlife-map {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.env-map-caption {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.7;
+    padding: 15px 8px 5px;
+}
+
+.env-map-note {
+    max-width: 850px;
+    margin: 22px auto 0;
+    color: #687467;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* WILDLIFE CARDS */
+
+.env-species-section {
+    padding: 85px 7%;
+    background: #C5D2C3;
+}
+
+.env-species-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.env-species-card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.env-species-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.env-species-card > img {
+    display: block;
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+.env-card-content {
+    padding: 26px;
+}
+
+.env-category {
+    color: #a27c3e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.env-card-content h3 {
+    color: #214b35;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin: 12px 0 4px;
+}
+
+.env-scientific {
+    color: #8a907f;
+    font-size: 13px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.env-card-content > p:not(.env-scientific) {
+    color: #667164;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.env-fact {
+    border-top: 1px solid #e8e9df;
+    padding-top: 15px;
+    margin-top: 17px;
+    color: #53634f;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.env-fact strong {
+    color: #214b35;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.env-photo-credit {
+    max-width: 850px;
+    margin: 30px auto 0;
+    text-align: center;
+    font-size: 11px;
+    color: #818579;
+    line-height: 1.8;
+}
+
+
+/* IMPORTANCE SECTION */
+
+.env-importance {
+    background: #8FA995;
+    padding: 85px 8%;
+}
+
+.env-importance-content {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.env-importance-content > div:first-child > p:last-child {
+    color: #657363;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.env-importance-points {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.env-point {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.env-point > span {
+    color: #b18a46;
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+}
+
+.env-point h3 {
+    color: #214b35;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.env-point p {
+    color: #687467;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* YOUTH ACTIONS */
+
+.env-youth-section {
+    padding: 85px 7%;
+    background: #B9C9B9;
+}
+
+.env-action-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.env-action-card {
+    padding: 28px;
+    background: #f1f3eb;
+    border-radius: 10px;
+    border-bottom: 3px solid #b79a5c;
+    transition: 0.3s;
+}
+
+.env-action-card:hover {
+    transform: translateY(-5px);
+    background: #e8eee3;
+}
+
+.env-action-number {
+    color: #b18a46;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+}
+
+.env-action-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #214b35;
+    font-size: 20px;
+    margin: 14px 0;
+}
+
+.env-action-card p {
+    color: #687467;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* BIODIVERSITY RESOURCE */
+
+.env-resource {
+    background: #AABDAE;
+    padding: 75px 7%;
+    text-align: center;
+}
+
+.env-resource > p:not(.env-small-heading) {
+    max-width: 700px;
+    margin: 15px auto 28px;
+    color: #687467;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+
+/* ENDING */
+
+.env-ending {
+    background: #173d2c;
+    padding: 75px 8%;
+    text-align: center;
+    color: white;
+}
+
+.env-ending h2 {
+    max-width: 850px;
+    margin: 15px auto;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 42px);
+    color: #f1dfb7;
+}
+
+.env-ending > p:not(.env-small-heading) {
+    max-width: 700px;
+    margin: 20px auto;
+    color: #e4e9df;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.env-ending > a {
+    display: inline-block;
+    color: #e5c67e;
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+
+/* FOOTER */
+
+.env-footer {
+    padding: 20px;
+    text-align: center;
+    background: #102d21;
+    color: #c8d1c7;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .env-navbar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .env-navigation {
+        justify-content: center;
+    }
+
+    .env-action-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .env-importance-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .env-species-grid,
+    .env-action-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .env-hero {
+        min-height: 450px;
+        padding: 65px 7%;
+    }
+
+    .env-map-section,
+    .env-species-section,
+    .env-youth-section {
+        padding: 60px 6%;
+    }
+
+    .env-species-card > img {
+        height: 230px;
+    }
+
+    .env-map-frame {
+        padding: 7px;
+    }
+
+    .env-navigation {
+        gap: 13px;
+    }
+
+}

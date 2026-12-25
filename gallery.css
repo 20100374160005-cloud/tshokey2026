@@ -1,0 +1,566 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    color: #263b31;
+    background: #faf9f5;
+}
+
+/* NAVIGATION */
+
+.gallery-header {
+    min-height: 78px;
+    padding: 15px 6%;
+    background: #183b32;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    color: #f1d69b;
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.gallery-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.gallery-header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.gallery-header nav a:hover {
+    color: #e9c77e;
+}
+
+/* HERO */
+
+.gallery-hero {
+    padding: 110px 8%;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(16, 45, 34, 0.78), rgba(16, 45, 34, 0.78)),
+        url("https://static.nationalgeographicbrasil.com/files/styles/image_3200/public/21-bhutan-happiness-sustainability.webp?h=608&w=760");
+    background-size: cover;
+    background-position: center;
+}
+
+.eyebrow {
+    color: #aa8246;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.gallery-hero .eyebrow {
+    color: #f0d69d;
+}
+
+.gallery-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 18px 0;
+}
+
+.gallery-hero > p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #f1f1e9;
+}
+
+.gold-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 25px;
+    background: #e2c17e;
+    color: #183b32;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* INTRODUCTION */
+
+.gallery-intro {
+    max-width: 800px;
+    margin: auto;
+    padding: 85px 25px;
+    text-align: center;
+}
+
+.gallery-intro h2,
+.section-heading h2,
+.submission-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 42px);
+    color: #214638;
+    margin: 15px 0;
+}
+
+.gallery-intro > p:last-child,
+.section-heading > p:last-child {
+    color: #707b73;
+    line-height: 1.9;
+}
+
+/* ARTWORK DISPLAY */
+
+.artworks-section {
+    padding: 75px 8%;
+    background: #f0f1e9;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.featured-art {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    background: white;
+    box-shadow: 0 10px 35px rgba(25, 55, 42, 0.08);
+}
+
+.featured-art img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+.art-description {
+    padding: 40px;
+    align-self: center;
+}
+
+.art-tag {
+    color: #a47c3f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.art-description h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    color: #214638;
+}
+
+.art-description p {
+    line-height: 1.9;
+    color: #68756c;
+    font-size: 14px;
+}
+
+.art-description .photo-credit {
+    font-size: 11px;
+    color: #8b938d;
+}
+
+.submission-heading {
+    margin-top: 85px;
+}
+
+.empty-gallery {
+    max-width: 850px;
+    margin: auto;
+    padding: 55px 30px;
+    text-align: center;
+    background: #fff;
+    border: 1px dashed #b8aa8d;
+}
+
+.empty-gallery h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #214638;
+}
+
+.empty-gallery p {
+    color: #707b73;
+    line-height: 1.9;
+}
+
+/* SUBMISSION FORM */
+
+.submission-section {
+    padding: 90px 20px;
+    background: #faf9f5;
+}
+
+.submission-content {
+    max-width: 720px;
+    margin: auto;
+}
+
+.submission-content > p {
+    color: #707b73;
+    line-height: 1.9;
+}
+
+.notice {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f0eadb;
+    border-left: 4px solid #b18a4b;
+}
+
+.notice strong {
+    color: #654d29;
+}
+
+.notice p {
+    color: #716b5e;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.art-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.art-form label {
+    margin-top: 10px;
+    font-weight: 700;
+    font-size: 13px;
+    color: #294b3c;
+}
+
+.art-form input,
+.art-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8ddd5;
+    background: white;
+    font: inherit;
+    font-size: 14px;
+}
+
+.art-form input:focus,
+.art-form textarea:focus {
+    outline: 2px solid #b18a4b;
+    border-color: transparent;
+}
+
+.art-form button {
+    margin-top: 15px;
+    padding: 16px;
+    border: none;
+    background: #214638;
+    color: white;
+    font-weight: 700;
+    font: inherit;
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 45px 20px;
+    text-align: center;
+    background: #183b32;
+    color: white;
+}
+
+footer h2 {
+    color: #f1d69b;
+    font-family: 'Playfair Display', serif;
+}
+
+footer p {
+    color: #d2d9d2;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+    .gallery-header {
+        flex-direction: column;
+    }
+
+    .gallery-header nav {
+        justify-content: center;
+    }
+
+    .featured-art {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-art img {
+        min-height: 250px;
+    }
+
+    .art-description {
+        padding: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-header nav {
+        gap: 12px;
+    }
+
+    .gallery-header nav a {
+        font-size: 11px;
+    }
+
+    .gallery-hero {
+        padding: 80px 7%;
+    }
+}
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f5f2e9;
+    color: #293d31;
+    font-family: 'Poppins', sans-serif;
+}
+
+.topbar {
+    background: #20392f;
+    padding: 22px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #e8c58b;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.nav-button {
+    background: #d8b878;
+    color: #20392f;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.gallery-hero {
+    background: linear-gradient(rgba(20, 48, 36, .78), rgba(20, 48, 36, .78)),
+                url("https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Paro%2C_Taktsang_Goemba_%28Tiger%27s_Nest%29_%2815221622304%29.jpg/1280px-Paro%2C_Taktsang_Goemba_%28Tiger%27s_Nest%29_%2815221622304%29.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 115px 20px;
+    color: white;
+}
+
+.gallery-hero p:first-child {
+    letter-spacing: 3px;
+    font-size: 12px;
+    color: #e8c58b;
+}
+
+.gallery-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    margin: 20px 0;
+}
+
+.gallery-hero p:last-child {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.gallery-container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.intro h2, .submit-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.intro p, .submit-section > p {
+    color: #69756b;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.art-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.art-card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(30, 50, 35, .07);
+}
+
+.art-card img, .art-placeholder {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.art-placeholder {
+    background: #dfe6d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6a806b;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;
+}
+
+.art-info {
+    padding: 23px;
+}
+
+.art-info span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #9b773e;
+}
+
+.art-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.art-info p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #68736a;
+}
+
+.art-info small {
+    display: block;
+    margin-top: 15px;
+    color: #9b773e;
+    font-size: 11px;
+}
+
+.submit-section {
+    margin-top: 75px;
+    background: white;
+    padding: 45px;
+    border-radius: 15px;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.submit-section form {
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    margin: 16px 0 7px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce1d9;
+    border-radius: 7px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 7px;
+    background: #294b3b;
+    color: white;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.notice {
+    font-size: 11px !important;
+    margin-top: 15px;
+    color: #9b773e !important;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #20392f;
+    color: white;
+    font-size: 12px;
+}
+
+@media(max-width: 800px) {
+    .art-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+    .art-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-hero h1 {
+        font-size: 36px;
+    }
+
+    .submit-section {
+        padding: 25px;
+    }
+}

@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Good Governance | Y-THRIVE Bhutan</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pillar-pages.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =====================================
+           LEADERSHIP PAGE COLOUR PALETTE
+        ===================================== */
+
+        :root {
+            --cream: #F7F4EA;
+            --soft-sage: #E8EBDD;
+            --wild-sage: #C7D0B6;
+            --moss: #788767;
+            --olive: #46563B;
+            --deep-olive: #303F2D;
+            --gold: #C4A46A;
+            --text: #424A3B;
+            --white: #FFFFFF;
+        }
+
+        .leadership-page {
+            background: var(--cream);
+            color: var(--text);
+        }
+
+        .leadership-page h1,
+        .leadership-page h2,
+        .leadership-page h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .leadership-page p,
+        .leadership-page li,
+        .leadership-page label,
+        .leadership-page input,
+        .leadership-page select,
+        .leadership-page textarea,
+        .leadership-page button {
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        /* =====================================
+           NAVIGATION
+        ===================================== */
+
+        .leadership-page .pillar-nav {
+            background: rgba(247, 244, 234, 0.97);
+            box-shadow: 0 3px 18px rgba(48, 63, 45, 0.08);
+        }
+
+        .leadership-page .pillar-brand {
+            color: var(--deep-olive);
+            font-family: 'Great Vibes', cursive;
+            font-size: 30px;
+        }
+
+        .leadership-page .pillar-nav-links a {
+            color: var(--deep-olive);
+            transition: color 0.3s ease;
+        }
+
+        .leadership-page .pillar-nav-links a:hover,
+        .leadership-page .pillar-nav-links a.active {
+            color: var(--moss);
+        }
+
+        /* =====================================
+           HERO SECTION
+        ===================================== */
+
+        .leadership-page .pillar-hero {
+            position: relative;
+            background-position: center;
+            background-size: cover;
+        }
+
+        .leadership-page .pillar-hero::before {
+            background: linear-gradient(
+                90deg,
+                rgba(35, 49, 32, 0.88),
+                rgba(35, 49, 32, 0.48),
+                rgba(35, 49, 32, 0.15)
+            );
+        }
+
+        .leadership-page .pillar-hero-content h1 {
+            color: #FFF9EC;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .leadership-page .pillar-hero-content p {
+            color: #F2F0E6;
+            line-height: 1.9;
+        }
+
+        .leadership-page .page-eyebrow {
+            color: #D9C18D;
+            letter-spacing: 3px;
+        }
+
+        /* =====================================
+           INTRODUCTION
+        ===================================== */
+
+        .leadership-page .pillar-intro {
+            background: var(--cream);
+            padding: 85px 10%;
+        }
+
+        .leadership-page .pillar-intro h2 {
+            color: var(--deep-olive);
+        }
+
+        .leadership-page .pillar-intro p {
+            color: #68715D;
+            line-height: 1.9;
+        }
+
+        .leadership-page .section-eyebrow {
+            color: var(--moss);
+            letter-spacing: 2.5px;
+            font-weight: 700;
+            font-size: 11px;
+        }
+
+        /* =====================================
+           WANGCHUCK DYNASTY
+        ===================================== */
+
+        .dynasty-section {
+            padding: 90px 8%;
+            background: var(--soft-sage);
+        }
+
+        .dynasty-section .pillar-section-heading h2 {
+            color: var(--deep-olive);
+        }
+
+        .dynasty-section .pillar-section-heading p {
+            color: #69745F;
+            line-height: 1.9;
+        }
+
+        .dynasty-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 35px;
+            margin-top: 50px;
+        }
+
+        .king-card {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            background: var(--cream);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(48, 63, 45, 0.09);
+            border: 1px solid rgba(120, 135, 103, 0.15);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .king-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 38px rgba(48, 63, 45, 0.15);
+        }
+
+        .king-card img {
+            width: 100%;
+            height: 100%;
+            min-height: 390px;
+            object-fit: cover;
+            object-position: top;
+            background: var(--wild-sage);
+        }
+
+        .king-content {
+            padding: 35px 38px;
+        }
+
+        .king-reign {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: var(--moss);
+            font-weight: 700;
+        }
+
+        .king-content h3 {
+            color: var(--deep-olive);
+            font-size: 25px;
+            margin: 13px 0 17px;
+        }
+
+        .king-content p {
+            color: #68715D;
+            line-height: 1.85;
+            font-size: 14px;
+        }
+
+        .king-content > strong {
+            display: block;
+            margin-top: 23px;
+            color: var(--olive);
+            font-size: 14px;
+        }
+
+        .king-content ul {
+            padding-left: 20px;
+            margin: 14px 0;
+        }
+
+        .king-content li {
+            margin-bottom: 11px;
+            line-height: 1.7;
+            font-size: 14px;
+            color: #59634F;
+        }
+
+        .king-content li::marker {
+            color: var(--moss);
+        }
+
+        .leadership-lesson {
+            margin-top: 25px;
+            padding: 19px 22px;
+            background: #E8EBDD;
+            border-left: 4px solid var(--gold);
+            border-radius: 0 12px 12px 0;
+        }
+
+        .leadership-lesson strong {
+            color: var(--deep-olive);
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .leadership-lesson p {
+            margin: 8px 0 0;
+            color: #59634F;
+            font-style: italic;
+        }
+
+        .portrait-credit {
+            font-size: 11px !important;
+            color: #929487 !important;
+            margin-top: 18px;
+        }
+
+        .image-note {
+            color: #77816C;
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        /* =====================================
+           YOUTH PARTICIPATION
+        ===================================== */
+
+        .leadership-page .pillar-content-section {
+            padding: 90px 8%;
+            background: var(--cream);
+        }
+
+        .leadership-page .pillar-section-heading h2 {
+            color: var(--deep-olive);
+        }
+
+        .leadership-page .pillar-section-heading p {
+            color: #707966;
+            line-height: 1.9;
+        }
+
+        .leadership-page .showcase-card {
+            background: #FFFFFF;
+            border-radius: 17px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(48, 63, 45, 0.08);
+            border: 1px solid #E7E9DC;
+            transition: transform 0.3s ease;
+        }
+
+        .leadership-page .showcase-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .leadership-page .showcase-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .leadership-page .showcase-text {
+            padding: 25px;
+        }
+
+        .leadership-page .showcase-text h3 {
+            color: var(--deep-olive);
+        }
+
+        .leadership-page .showcase-text p {
+            color: #69735F;
+            line-height: 1.8;
+        }
+
+        /* =====================================
+           COMPETITION SECTION
+        ===================================== */
+
+        .leadership-page .competition-section {
+            padding: 90px 8%;
+            background: var(--deep-olive);
+        }
+
+        .leadership-page .competition-section .section-eyebrow {
+            color: #D5BD88;
+        }
+
+        .leadership-page .competition-section h2 {
+            color: #F8F4E9;
+        }
+
+        .leadership-page .competition-section .pillar-section-heading p {
+            color: #D2D9C8;
+        }
+
+        .leadership-page .competition-grid {
+            margin-top: 45px;
+            gap: 25px;
+        }
+
+        .leadership-page .competition-card {
+            background: #F5F2E8;
+            padding: 32px;
+            border-radius: 15px;
+            border: 1px solid rgba(196, 164, 106, 0.35);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        .leadership-page .competition-card:hover {
+            transform: translateY(-6px);
+            background: #FFFFFF;
+        }
+
+        .leadership-page .competition-number {
+            color: #8B7954;
+            font-size: 11px;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+
+        .leadership-page .competition-card h3 {
+            color: var(--deep-olive);
+            margin: 17px 0 12px;
+        }
+
+        .leadership-page .competition-card p {
+            color: #69715F;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        /* =====================================
+           REGISTRATION SECTION
+        ===================================== */
+
+        .registration-section {
+            padding: 95px 8%;
+            background: #E8EBDD;
+        }
+
+        .registration-section .pillar-section-heading h2 {
+            color: var(--deep-olive);
+        }
+
+        .registration-section .pillar-section-heading p {
+            color: #69745F;
+            line-height: 1.9;
+        }
+
+        .registration-container {
+            max-width: 760px;
+            margin: 45px auto 0;
+            background: #FAF8F0;
+            padding: 45px;
+            border-radius: 20px;
+            box-shadow: 0 12px 35px rgba(48, 63, 45, 0.10);
+            border: 1px solid rgba(120, 135, 103, 0.20);
+        }
+
+        .registration-container h3 {
+            color: var(--deep-olive);
+            font-size: 25px;
+        }
+
+        .registration-container > p {
+            color: #77806C;
+            line-height: 1.8;
+        }
+
+        .registration-form {
+            display: grid;
+            gap: 23px;
+            margin-top: 30px;
+        }
+
+        .registration-form label {
+            display: block;
+            margin-bottom: 9px;
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--deep-olive);
+        }
+
+        .registration-form input,
+        .registration-form select,
+        .registration-form textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #D6DDCB;
+            border-radius: 9px;
+            font: inherit;
+            font-size: 14px;
+            background: #FFFFFF;
+            color: var(--text);
+            outline: none;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .registration-form input:focus,
+        .registration-form select:focus,
+        .registration-form textarea:focus {
+            border-color: var(--moss);
+            box-shadow: 0 0 0 3px rgba(120, 135, 103, 0.13);
+        }
+
+        .registration-form textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .registration-form button {
+            padding: 16px;
+            border: none;
+            border-radius: 9px;
+            background: var(--olive);
+            color: white;
+            font: inherit;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .registration-form button:hover {
+            background: var(--deep-olive);
+            transform: translateY(-2px);
+        }
+
+        .registration-note {
+            font-size: 12px;
+            line-height: 1.8;
+            color: #858A79;
+            margin-top: 25px;
+        }
+
+        /* =====================================
+           YOUTH CONTRIBUTION
+        ===================================== */
+
+        .leadership-page .youth-action {
+            padding: 85px 10%;
+            background: var(--cream);
+        }
+
+        .leadership-page .youth-action h2 {
+            color: var(--deep-olive);
+        }
+
+        .leadership-page .youth-action ul {
+            margin-top: 25px;
+        }
+
+        .leadership-page .youth-action li {
+            color: #626E57;
+            line-height: 2;
+            margin-bottom: 10px;
+        }
+
+        .leadership-page .youth-action li::marker {
+            color: var(--moss);
+        }
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .leadership-page .pillar-footer {
+            background: #263526;
+            color: #E8EBDD;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .leadership-page .pillar-footer p {
+            color: #D5DCCB;
+            line-height: 1.8;
+        }
+
+        /* =====================================
+           RESPONSIVE DESIGN
+        ===================================== */
+
+        @media (max-width: 750px) {
+
+            .dynasty-section,
+            .registration-section {
+                padding: 65px 6%;
+            }
+
+            .king-card {
+                grid-template-columns: 1fr;
+            }
+
+            .king-card img {
+                height: 320px;
+                min-height: 0;
+                object-position: top;
+            }
+
+            .king-content {
+                padding: 27px;
+            }
+
+            .king-content h3 {
+                font-size: 22px;
+            }
+
+            .registration-container {
+                padding: 27px;
+            }
+
+            .leadership-page .competition-section,
+            .leadership-page .pillar-content-section {
+                padding: 65px 6%;
+            }
+
+        }
+
+        @media (max-width: 480px) {
+
+            .king-card img {
+                height: 270px;
+            }
+
+            .king-content {
+                padding: 22px;
+            }
+
+            .registration-container {
+                padding: 22px;
+            }
+
+            .leadership-page .pillar-hero-content h1 {
+                font-size: 36px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="pillar-page leadership-page">
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="pillar-nav">
+
+        <a href="index.html" class="pillar-brand">
+            Y-THRIVE Bhutan
+        </a>
+
+        <div class="pillar-nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="development.html">Development</a>
+            <a href="environment.html">Environment</a>
+            <a href="culture.html">Culture</a>
+            <a href="leadership.html" class="active">Good Governance</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <header class="pillar-hero"
+        style="background-image: url('https://www.unicef.org/bhutan/sites/unicef.org.bhutan/files/styles/media_large_image/public/IMG_7934.JPG.webp?itok=Qijgg3Ct');">
+
+        <div class="pillar-hero-content">
+
+            <span class="page-eyebrow">
+                FOURTH PILLAR OF GNH
+            </span>
+
+            <h1>Good Governance</h1>
+
+            <p>
+                Encouraging responsible leadership, transparency,
+                participation and accountability to build a better
+                future for Bhutan.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="pillar-intro">
+
+        <span class="section-eyebrow">
+            LEADERSHIP AND RESPONSIBILITY
+        </span>
+
+        <h2>Creating Responsible Future Leaders</h2>
+
+        <p>
+            Good governance ensures that decisions are made responsibly
+            and that people have opportunities to participate in shaping
+            their communities. Young Bhutanese can contribute by becoming
+            informed, active and responsible citizens.
+        </p>
+
+    </section>
+
+
+    <!-- THE WANGCHUCK DYNASTY -->
+
+    <section class="dynasty-section soft-background">
+
+        <div class="pillar-section-heading">
+
+            <span class="section-eyebrow">
+                A LEGACY OF LEADERSHIP
+            </span>
+
+            <h2>The Wangchuck Dynasty</h2>
+
+            <p>
+                Discover the contributions of Bhutan's five Druk Gyalpos
+                and the leadership values that continue to inspire
+                generations of Bhutanese.
+            </p>
+
+        </div>
+
+
+        <div class="dynasty-grid">
+
+            <!-- FIRST KING -->
+
+            <article class="king-card">
+
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Ugyen_Wangchuck,_1905_(cropped).jpg"
+                    alt="His Majesty the First Druk Gyalpo, Ugyen Wangchuck"
+                    loading="lazy"
+                >
+
+                <div class="king-content">
+
+                    <span class="king-reign">
+                        FIRST DRUK GYALPO · 1907–1926
+                    </span>
+
+                    <h3>His Majesty Ugyen Wangchuck</h3>
+
+                    <p>
+                        The founder of Bhutan's hereditary monarchy,
+                        His Majesty is remembered for unifying the
+                        country and establishing a foundation for
+                        national stability.
+                    </p>
+
+                    <strong>Leadership Initiatives</strong>
+
+                    <ul>
+                        <li>Unified Bhutan under a central authority.</li>
+                        <li>Established the Wangchuck monarchy in 1907.</li>
+                        <li>Promoted diplomacy and peaceful relations.</li>
+                        <li>Signed the Treaty of Punakha in 1910.</li>
+                    </ul>
+
+                    <div class="leadership-lesson">
+                        <strong>Leadership Lesson</strong>
+                        <p>
+                            True leadership begins with unity,
+                            diplomacy and a vision for the future.
+                        </p>
+                    </div>
+
+                    <p class="portrait-credit">
+                        Portrait: John Claude White / British Library,
+                        via Wikimedia Commons.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- SECOND KING -->
+
+            <article class="king-card">
+
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Bhutan-Jigme-Wangchuck.jpg"
+                    alt="His Majesty the Second Druk Gyalpo, Jigme Wangchuck"
+                    loading="lazy"
+                >
+
+                <div class="king-content">
+
+                    <span class="king-reign">
+                        SECOND DRUK GYALPO · 1926–1952
+                    </span>
+
+                    <h3>His Majesty Jigme Wangchuck</h3>
+
+                    <p>
+                        The Second Druk Gyalpo strengthened Bhutan's
+                        administration and continued the work of
+                        consolidating the country.
+                    </p>
+
+                    <strong>Leadership Initiatives</strong>
+
+                    <ul>
+                        <li>Strengthened the central administration.</li>
+                        <li>Reformed aspects of taxation and governance.</li>
+                        <li>Supported improvements to schools and monasteries.</li>
+                        <li>Helped maintain Bhutan's international relations.</li>
+                    </ul>
+
+                    <div class="leadership-lesson">
+                        <strong>Leadership Lesson</strong>
+                        <p>
+                            Effective leadership requires responsibility,
+                            stability and fair administration.
+                        </p>
+                    </div>
+
+                    <p class="portrait-credit">
+                        Portrait: Wikimedia Commons.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- THIRD KING -->
+
+            <article class="king-card">
+
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Jigme_Dorje_Wangchuck_portrait_(cropped).jpg"
+                    alt="His Majesty the Third Druk Gyalpo, Jigme Dorji Wangchuck"
+                    loading="lazy"
+                >
+
+                <div class="king-content">
+
+                    <span class="king-reign">
+                        THIRD DRUK GYALPO · 1952–1972
+                    </span>
+
+                    <h3>His Majesty Jigme Dorji Wangchuck</h3>
+
+                    <p>
+                        Widely remembered as the Father of Modern Bhutan,
+                        His Majesty introduced important political,
+                        social and economic reforms.
+                    </p>
+
+                    <strong>Leadership Initiatives</strong>
+
+                    <ul>
+                        <li>Established the National Assembly in 1953.</li>
+                        <li>Introduced planned national development.</li>
+                        <li>Advanced land and social reforms.</li>
+                        <li>Established important national institutions.</li>
+                        <li>Led Bhutan into the United Nations in 1971.</li>
+                    </ul>
+
+                    <div class="leadership-lesson">
+                        <strong>Leadership Lesson</strong>
+                        <p>
+                            A visionary leader creates opportunities
+                            and institutions that benefit future generations.
+                        </p>
+                    </div>
+
+                    <p class="portrait-credit">
+                        Portrait: Wikimedia Commons.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- FOURTH KING -->
+
+            <article class="king-card">
+
+                <img
+                    src="https://www.developmentaid.org/api/frontend/cms/file/2022/01/Jigme-Singye-Wangchuck.jpg"
+                    alt="His Majesty the Fourth Druk Gyalpo, Jigme Singye Wangchuck"
+                    loading="lazy"
+                >
+
+                <div class="king-content">
+
+                    <span class="king-reign">
+                        FOURTH DRUK GYALPO · 1972–2006
+                    </span>
+
+                    <h3>His Majesty Jigme Singye Wangchuck</h3>
+
+                    <p>
+                        His Majesty introduced the philosophy of
+                        Gross National Happiness, placing the
+                        well-being of people at the centre of
+                        national development.
+                    </p>
+
+                    <strong>Leadership Initiatives</strong>
+
+                    <ul>
+                        <li>Introduced and championed Gross National Happiness.</li>
+                        <li>Promoted environmental conservation and cultural preservation.</li>
+                        <li>Decentralised decision-making and strengthened local governance.</li>
+                        <li>Initiated Bhutan's transition towards parliamentary democracy.</li>
+                    </ul>
+
+                    <div class="leadership-lesson">
+                        <strong>Leadership Lesson</strong>
+                        <p>
+                            Great leadership is measured not only by
+                            achievements, but by compassion and concern
+                            for people's happiness.
+                        </p>
+                    </div>
+
+                    <p class="portrait-credit">
+                        Portrait: DevelopmentAid.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- FIFTH KING -->
+
+            <article class="king-card">
+
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/e/e5/King_Jigme_Khesar_Namgyel_Wangchuck_%28edit%29_%28cropped%29.jpg"
+                    alt="His Majesty the Fifth Druk Gyalpo, Jigme Khesar Namgyel Wangchuck"
+                    loading="lazy"
+                >
+
+                <div class="king-content">
+
+                    <span class="king-reign">
+                        FIFTH DRUK GYALPO · 2006–PRESENT
+                    </span>
+
+                    <h3>His Majesty Jigme Khesar Namgyel Wangchuck</h3>
+
+                    <p>
+                        His Majesty continues Bhutan's journey of
+                        development, democratic governance and
+                        service to the people.
+                    </p>
+
+                    <strong>Leadership Initiatives</strong>
+
+                    <ul>
+                        <li>Guided the implementation of Bhutan's democratic Constitution.</li>
+                        <li>Established the Kidu Foundation to support people in need.</li>
+                        <li>Promoted the DeSuung programme and volunteer service.</li>
+                        <li>Initiated Gelephu Mindfulness City as a long-term development vision.</li>
+                    </ul>
+
+                    <div class="leadership-lesson">
+                        <strong>Leadership Lesson</strong>
+                        <p>
+                            Leadership is about service, empathy
+                            and building a better future for everyone.
+                        </p>
+                    </div>
+
+                    <p class="portrait-credit">
+                        Portrait: Royal Family of Bhutan, via Wikimedia Commons.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <p class="image-note" style="margin-top: 30px;">
+            Historical information and portraits are presented for
+            educational purposes. Please retain image credits when
+            publishing the website.
+        </p>
+
+    </section>
+
+
+    <!-- YOUTH PARTICIPATION -->
+
+    <section class="pillar-content-section">
+
+        <div class="pillar-section-heading">
+
+            <span class="section-eyebrow">
+                YOUTH PARTICIPATION
+            </span>
+
+            <h2>Young Voices, Meaningful Change</h2>
+
+            <p>
+                Young people can practise leadership by sharing ideas,
+                working together and taking responsibility in their
+                schools and communities.
+            </p>
+
+        </div>
+
+
+        <div class="showcase-grid">
+
+            <article class="showcase-card">
+
+                <img
+                    src="https://www.unicef.org/bhutan/sites/unicef.org.bhutan/files/styles/media_large_image/public/IMG_7934.JPG.webp?itok=Qijgg3Ct"
+                    alt="Bhutanese student speaking during a youth presentation"
+                >
+
+                <div class="showcase-text">
+
+                    <h3>Public Speaking and Participation</h3>
+
+                    <p>
+                        Bhutanese students take part in presentations
+                        and share ideas with others. Activities like
+                        these help young people build confidence,
+                        communication skills and leadership abilities.
+                    </p>
+
+                    <p class="image-note">
+                        Photograph: UNICEF Bhutan.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="showcase-card">
+
+                <img
+                    src="https://www.unicef.org/bhutan/sites/unicef.org.bhutan/files/styles/open_graph_image/public/IMG_4599.JPG.jpeg?itok=YLAhR2lE"
+                    alt="Bhutanese youth presenting an innovation project"
+                >
+
+                <div class="showcase-text">
+
+                    <h3>Innovation and Problem Solving</h3>
+
+                    <p>
+                        Youth innovation activities encourage students
+                        to identify challenges and present practical
+                        solutions. They also teach teamwork and
+                        responsible decision-making.
+                    </p>
+
+                    <p class="image-note">
+                        Photograph: UNICEF Bhutan.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- YOUTH LEADERSHIP COMPETITIONS -->
+
+    <section class="competition-section">
+
+        <div class="pillar-section-heading">
+
+            <span class="section-eyebrow">
+                GET INVOLVED
+            </span>
+
+            <h2>Youth Leadership Activities</h2>
+
+            <p>
+                Schools and youth groups can organise activities
+                that encourage responsible citizenship.
+            </p>
+
+        </div>
+
+
+        <div class="competition-grid">
+
+            <article class="competition-card">
+
+                <span class="competition-number">
+                    01 / LEADERSHIP
+                </span>
+
+                <h3>Young Leaders' Challenge</h3>
+
+                <p>
+                    Students present ideas to address problems in their
+                    schools or communities and explain how they would
+                    put their ideas into action.
+                </p>
+
+            </article>
+
+
+            <article class="competition-card">
+
+                <span class="competition-number">
+                    02 / DEBATE
+                </span>
+
+                <h3>GNH Debate Competition</h3>
+
+                <p>
+                    Organise debates on topics related to Gross National
+                    Happiness, responsible citizenship and sustainable
+                    national development.
+                </p>
+
+            </article>
+
+
+            <article class="competition-card">
+
+                <span class="competition-number">
+                    03 / MANAGEMENT
+                </span>
+
+                <h3>Management Challenge</h3>
+
+                <p>
+                    Work in teams to plan an event, manage resources,
+                    assign responsibilities and solve practical
+                    organisational challenges.
+                </p>
+
+            </article>
+
+
+            <article class="competition-card">
+
+                <span class="competition-number">
+                    04 / PARTICIPATION
+                </span>
+
+                <h3>Student Voice Forum</h3>
+
+                <p>
+                    Create a platform where students can share suggestions,
+                    discuss school concerns and practise respectful
+                    decision-making.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- YOUTH LEADERSHIP REGISTRATION -->
+
+    <section class="registration-section" id="registration">
+
+        <div class="pillar-section-heading">
+
+            <span class="section-eyebrow">
+                YOUR OPPORTUNITY
+            </span>
+
+            <h2>Become a Young Leader</h2>
+
+            <p>
+                Have an idea? Want to express your opinions, challenge
+                perspectives or demonstrate your management skills?
+                Take the first step towards becoming a responsible
+                young leader.
+            </p>
+
+        </div>
+
+
+        <div class="registration-container">
+
+            <h3>Youth Leadership Competition Registration</h3>
+
+            <p>
+                Choose your competition and tell us why you would
+                like to participate.
+            </p>
+
+
+            <form class="registration-form" action="#" method="get">
+
+                <div>
+
+                    <label for="participant-name">
+                        Participant Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="participant-name"
+                        name="participant-name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <div>
+
+                    <label for="school-name">
+                        School / Youth Group
+                    </label>
+
+                    <input
+                        type="text"
+                        id="school-name"
+                        name="school-name"
+                        placeholder="Enter your school or youth group"
+                        required
+                    >
+
+                </div>
+
+
+                <div>
+
+                    <label for="competition-category">
+                        Choose Your Competition
+                    </label>
+
+                    <select
+                        id="competition-category"
+                        name="competition-category"
+                        required
+                    >
+
+                        <option value="">
+                            Select a category
+                        </option>
+
+                        <option value="public-speaking">
+                            Public Speaking
+                        </option>
+
+                        <option value="debate">
+                            Debate Competition
+                        </option>
+
+                        <option value="management">
+                            Management Challenge
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div>
+
+                    <label for="motivation">
+                        Why would you like to participate?
+                    </label>
+
+                    <textarea
+                        id="motivation"
+                        name="motivation"
+                        placeholder="Share your ideas and motivation..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit">
+                    Submit Registration Interest
+                </button>
+
+            </form>
+
+
+            <p class="registration-note">
+                Registration is intended to be coordinated through
+                participating schools or youth groups. This is currently
+                a demonstration form; it needs to be connected to a
+                secure submission service before entries can actually
+                be received. Participants should seek support from
+                a teacher or parent/guardian when registering.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- YOUTH CONTRIBUTION -->
+
+    <section class="youth-action">
+
+        <span class="section-eyebrow">
+            YOUR CONTRIBUTION
+        </span>
+
+        <h2>How Can Youths Promote Good Governance?</h2>
+
+        <ul>
+
+            <li>
+                Participate actively in school and community discussions.
+            </li>
+
+            <li>
+                Practise honesty, fairness and responsibility.
+            </li>
+
+            <li>
+                Respect different opinions and listen to others.
+            </li>
+
+            <li>
+                Take part in community service and volunteer activities.
+            </li>
+
+            <li>
+                Learn about the Constitution and the responsibilities of citizens.
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="pillar-footer">
+
+        <p>
+            Y-THRIVE Bhutan | Youth for Gross National Happiness
+        </p>
+
+        <p>
+            Responsible citizens build a stronger Bhutan.
+        </p>
+
+    </footer>
+
+
+</body>
+</html>

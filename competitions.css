@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f5f2e9;
+    color: #293d31;
+    font-family: 'Poppins', sans-serif;
+}
+
+.topbar {
+    background: #20392f;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #e8c58b;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.nav-button {
+    background: #d8b878;
+    color: #20392f;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.competition-hero {
+    background: linear-gradient(rgba(24, 51, 37, .82), rgba(24, 51, 37, .82)),
+                url("https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Paro%2C_Taktsang_Goemba_%28Tiger%27s_Nest%29_%2815221622304%29.jpg/1280px-Paro%2C_Taktsang_Goemba_%28Tiger%27s_Nest%29_%2815221622304%29.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 110px 20px;
+    color: white;
+}
+
+.competition-hero p:first-child {
+    color: #e8c58b;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.competition-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.competition-hero p:last-child {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.competition-container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.competition-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.competition-intro h2, .registration h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.competition-intro p, .registration > p {
+    color: #68736a;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.competition-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.competition-card {
+    background: white;
+    border-radius: 13px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(30, 50, 35, .06);
+}
+
+.category {
+    color: #a17a40;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.competition-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.competition-card p {
+    color: #68736a;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.competition-card .details {
+    margin-top: 18px;
+    color: #9b773e;
+    font-size: 12px;
+}
+
+.competition-card a {
+    display: inline-block;
+    margin-top: 22px;
+    background: #294b3b;
+    color: white;
+    text-decoration: none;
+    padding: 11px 17px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.registration {
+    max-width: 750px;
+    background: white;
+    border-radius: 15px;
+    padding: 42px;
+    margin: 75px auto 0;
+}
+
+.registration form {
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    margin: 16px 0 7px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce1d9;
+    border-radius: 7px;
+    font-family: inherit;
+    background: white;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 7px;
+    background: #294b3b;
+    color: white;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.notice {
+    margin-top: 15px;
+    color: #9b773e !important;
+    font-size: 11px !important;
+}
+
+footer {
+    background: #20392f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
+
+@media(max-width: 800px) {
+    .competition-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+    .competition-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .competition-hero h1 {
+        font-size: 35px;
+    }
+
+    .registration {
+        padding: 25px;
+    }
+}

@@ -1,0 +1,610 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* =========================================
+   Y-THRIVE BHUTAN - FOUR PILLARS
+   ========================================= */
+
+:root {
+    --dark-forest: #263D32;
+    --sage: #9CAF88;
+    --pale-lime: #DCE8A8;
+    --pastel-mint: #D5E9DC;
+
+    --text-dark: #263D32;
+    --text-muted: #46594B;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.pillar-page {
+    margin: 0;
+    color: var(--text-dark);
+    font-family: 'DM Sans', sans-serif;
+    background: var(--sage);
+}
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+
+.pillar-nav {
+    min-height: 82px;
+    padding: 12px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--dark-forest);
+    position: relative;
+    z-index: 10;
+}
+
+.pillar-brand {
+    color: var(--pastel-mint);
+    text-decoration: none;
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    white-space: nowrap;
+}
+
+.pillar-nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.pillar-nav-links a {
+    color: var(--pastel-mint);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color .25s ease;
+}
+
+.pillar-nav-links a:hover,
+.pillar-nav-links a.active {
+    color: var(--pale-lime);
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+
+.pillar-hero {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    padding: 75px 9%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    isolation: isolate;
+}
+
+.pillar-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(24, 43, 32, .88),
+        rgba(24, 43, 32, .48)
+    );
+    z-index: -1;
+}
+
+.pillar-hero-content {
+    max-width: 780px;
+    color: var(--pastel-mint);
+}
+
+.page-eyebrow {
+    color: var(--pale-lime);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.pillar-hero h1 {
+    color: #FFFFFF;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 6vw, 65px);
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.pillar-hero p {
+    max-width: 650px;
+    color: #F1F5EF;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   INTRODUCTION
+   ========================================= */
+
+.pillar-intro {
+    max-width: 900px;
+    margin: auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.pillar-intro h2,
+.pillar-section-heading h2,
+.youth-action h2 {
+    color: var(--dark-forest);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 42px);
+    margin: 15px 0;
+}
+
+.pillar-intro p,
+.pillar-section-heading p {
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.section-eyebrow {
+    color: #405B43;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   IMAGE SECTIONS
+   ========================================= */
+
+.pillar-content-section {
+    padding: 75px 7%;
+}
+
+.soft-background {
+    background: var(--pastel-mint);
+}
+
+.pillar-section-heading {
+    max-width: 800px;
+    text-align: center;
+    margin: 0 auto 45px;
+}
+
+.showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.showcase-card {
+    background: #C1D2B5;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(0,0,0,.10);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.showcase-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0,0,0,.15);
+}
+
+.showcase-card img {
+    display: block;
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+}
+
+.showcase-text {
+    padding: 25px;
+}
+
+.showcase-text h3,
+.leader-description h3,
+.quiz-question h3 {
+    color: var(--dark-forest);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 0 0 12px;
+}
+
+.showcase-text p,
+.leader-description p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.image-note {
+    color: #405B43;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* =========================================
+   YOUTH ACTION
+   ========================================= */
+
+.youth-action {
+    max-width: 900px;
+    margin: 70px auto;
+    padding: 45px;
+    background: var(--sage);
+    border-left: 5px solid var(--pale-lime);
+    border-radius: 5px;
+}
+
+.youth-action ul {
+    padding-left: 22px;
+}
+
+.youth-action li {
+    color: var(--text-dark);
+    line-height: 2;
+    padding-left: 5px;
+}
+
+/* =========================================
+   QUIZ
+   ========================================= */
+
+.quiz-section {
+    background: var(--pastel-mint);
+    padding: 80px 7%;
+}
+
+.quiz-question {
+    max-width: 850px;
+    margin: 18px auto;
+    padding: 25px;
+    background: #C1D2B5;
+    border-radius: 6px;
+    border: 1px solid var(--sage);
+}
+
+.quiz-question p {
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+.quiz-question details {
+    margin-top: 15px;
+    border-top: 1px solid var(--sage);
+    padding-top: 14px;
+}
+
+.quiz-question summary {
+    cursor: pointer;
+    color: var(--dark-forest);
+    font-weight: 700;
+}
+
+.quiz-question details p {
+    padding: 10px 15px;
+    background: var(--sage);
+    border-radius: 4px;
+}
+
+/* =========================================
+   LEADERSHIP FEATURE
+   ========================================= */
+
+.leader-feature {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.leader-feature img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.leader-description {
+    padding: 15px;
+}
+
+/* =========================================
+   COMPETITIONS
+   ========================================= */
+
+.competition-section {
+    padding: 80px 7%;
+    background: var(--pastel-mint);
+}
+
+.competition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.competition-card {
+    padding: 30px;
+    background: #C1D2B5;
+    border-radius: 7px;
+    border-bottom: 4px solid var(--pale-lime);
+}
+
+.competition-number {
+    color: #405B43;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.competition-card h3 {
+    color: var(--dark-forest);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.competition-card p {
+    color: var(--text-muted);
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.pillar-footer {
+    padding: 35px 20px;
+    background: var(--dark-forest);
+    color: var(--pastel-mint);
+    text-align: center;
+}
+
+.pillar-footer p {
+    color: var(--pastel-mint);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.back-home {
+    text-align: center;
+    padding: 25px 20px 65px;
+}
+
+.back-home a {
+    color: var(--dark-forest);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* =========================================
+   DEVELOPMENT PAGE
+   ========================================= */
+
+.development-page {
+    background: var(--pastel-mint);
+}
+
+.development-page .pillar-intro {
+    background: var(--pastel-mint);
+}
+
+.development-page .pillar-content-section,
+.development-page .quiz-section {
+    background: var(--sage);
+}
+
+.development-page .youth-action {
+    background: var(--pale-lime);
+}
+
+/* =========================================
+   ENVIRONMENT PAGE
+   ========================================= */
+
+.environment-page {
+    background: var(--sage);
+}
+
+.environment-page .pillar-intro,
+.environment-page .pillar-content-section,
+.environment-page .quiz-section {
+    background: var(--sage);
+}
+
+.environment-page .youth-action {
+    background: var(--pastel-mint);
+}
+
+/* =========================================
+   CULTURE PAGE
+   ========================================= */
+
+.culture-page {
+    background: var(--pastel-mint);
+}
+
+.culture-page .pillar-intro,
+.culture-page .pillar-content-section,
+.culture-page .quiz-section {
+    background: var(--pastel-mint);
+}
+
+.culture-page .youth-action {
+    background: var(--sage);
+}
+
+/* =========================================
+   LEADERSHIP PAGE
+   ========================================= */
+
+.leadership-page {
+    background: var(--sage);
+}
+
+.leadership-page .pillar-intro,
+.leadership-page .pillar-content-section,
+.leadership-page .quiz-section {
+    background: var(--sage);
+}
+
+.leadership-page .youth-action,
+.leadership-page .competition-section {
+    background: var(--pastel-mint);
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+.pillar-page button,
+.pillar-page .primary-button {
+    background: var(--dark-forest);
+    color: var(--pastel-mint);
+    border: 1px solid var(--dark-forest);
+    border-radius: 7px;
+    padding: 11px 20px;
+    cursor: pointer;
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+   ========================================= */
+
+@media (max-width: 850px) {
+
+    .pillar-nav {
+        flex-direction: column;
+        padding: 18px 5%;
+    }
+
+    .pillar-nav-links {
+        justify-content: center;
+        gap: 14px 20px;
+    }
+
+    .leader-feature {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .showcase-grid,
+    .competition-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pillar-hero {
+        min-height: 380px;
+        padding: 55px 7%;
+    }
+
+    .pillar-content-section,
+    .quiz-section,
+    .competition-section {
+        padding: 55px 20px;
+    }
+
+    .pillar-intro {
+        padding: 60px 22px;
+    }
+
+    .youth-action {
+        margin: 45px 20px;
+        padding: 28px;
+    }
+
+    .showcase-card img {
+        height: 250px;
+    }
+}
+/* DEVELOPMENT PAGE COLOUR TEST */
+
+body.pillar-page.development-page {
+    background-color: #D5E9DC !important;
+}
+
+body.pillar-page.development-page .pillar-intro {
+    background-color: #DCE8A8 !important;
+}
+
+body.pillar-page.development-page .pillar-content-section {
+    background-color: #9CAF88 !important;
+}
+
+body.pillar-page.development-page .youth-action {
+    background-color: #D5E9DC !important;
+}
+/* Y-THRIVE BHUTAN – SAGE AND OLIVE THEME */
+
+/* Overall pillar page background */
+body.pillar-page {
+    background-color: #DCE5D5 !important;
+    color: #263326;
+}
+
+/* Navigation */
+.pillar-page .pillar-nav {
+    background-color: #465333 !important;
+}
+
+/* Introduction */
+.pillar-page .pillar-intro {
+    background-color: #DCE5D5 !important;
+}
+
+/* Main content sections */
+.pillar-page .pillar-content-section {
+    background-color: #A3B18A !important;
+}
+
+/* Alternate sections */
+.pillar-page .soft-background {
+    background-color: #DCE5D5 !important;
+}
+
+/* Youth activities */
+.pillar-page .youth-action {
+    background-color: #A3B18A !important;
+}
+
+/* Quizzes */
+.pillar-page .quiz-section {
+    background-color: #DCE5D5 !important;
+}
+
+/* Leadership and competitions */
+.pillar-page .leader-feature,
+.pillar-page .competition-section {
+    background-color: #A3B18A !important;
+}
+
+/* Cards */
+.pillar-page .showcase-card,
+.pillar-page .competition-card {
+    background-color: #DCE5D5 !important;
+}
+
+/* Footer */
+.pillar-page footer {
+    background-color: #465333 !important;
+}

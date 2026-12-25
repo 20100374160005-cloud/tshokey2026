@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f5f2e9;
+    color: #293d31;
+    font-family: 'Poppins', sans-serif;
+}
+
+.topbar {
+    background: #20392f;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #e8c58b;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.back-link {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.history-hero {
+    background: linear-gradient(rgba(27, 53, 39, .83), rgba(27, 53, 39, .83)),
+                url("https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Paro%2C_Taktsang_Goemba_%28Tiger%27s_Nest%29_%2815221622304%29.jpg/1280px-Paro%2C_Taktsang_Goemba_%28Tiger%27s_Nest%29_%2815221622304%29.jpg");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    padding: 105px 20px;
+    color: white;
+}
+
+.history-hero p:first-child {
+    color: #e8c58b;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.history-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 46px;
+    margin: 20px 0;
+}
+
+.history-container {
+    max-width: 950px;
+    padding: 60px 25px;
+    margin: auto;
+}
+
+.history-intro {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.history-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.history-intro p {
+    color: #69756b;
+    line-height: 1.9;
+}
+
+.history-card {
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 25px;
+    background: white;
+    padding: 32px;
+    border-radius: 13px;
+    margin-bottom: 25px;
+    box-shadow: 0 7px 22px rgba(30, 50, 35, .05);
+}
+
+.history-number {
+    color: #b28a4d;
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+}
+
+.history-card span {
+    color: #a17a40;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.history-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin: 10px 0 15px;
+}
+
+.history-card p {
+    color: #68736a;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+.history-card ul {
+    margin: 15px 0 0 20px;
+    color: #68736a;
+    line-height: 2;
+    font-size: 13px;
+}
+
+.history-card img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.history-message {
+    margin-top: 55px;
+    padding: 45px;
+    background: #294b3b;
+    color: white;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.history-message h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 31px;
+    margin-bottom: 15px;
+}
+
+.history-message p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #e3e8df;
+}
+
+.history-message a {
+    display: inline-block;
+    background: #d8b878;
+    color: #20392f;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+footer {
+    background: #20392f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
+
+@media(max-width: 600px) {
+    .history-hero h1 {
+        font-size: 34px;
+    }
+
+    .history-card {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 23px;
+    }
+}
